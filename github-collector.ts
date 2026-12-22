@@ -83,4 +83,4 @@ async function collectIssues() {
   }
 }
 
-collectIssues();
+void collectIssues();
