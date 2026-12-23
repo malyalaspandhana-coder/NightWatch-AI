@@ -3,7 +3,7 @@ async function loadDashboard() {
   if (message) message.textContent = "Loading latest project data...";
   try {
     const response = await fetch("nightwatch-log.jsonl", { cache: "no-store" });
-    if (!response.ok) throw new Error("Could not load logs/nightwatch-log.jsonl. Confirm the local server is running.");
+    if (!response.ok) throw new Error("Could not load nightwatch-log.jsonl. Confirm the local server is running.");
     const raw = await response.text();
     const records = raw.split(/\r?\n/).filter(x => x.trim()).map(x => JSON.parse(x));
     if (!records.length) throw new Error("No collection records found.");
