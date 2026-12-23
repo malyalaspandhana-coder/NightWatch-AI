@@ -49,3 +49,11 @@ NightWatch AI is a working prototype demonstrating automated GitHub issue collec
 ## Repository
 
 [GitHub Repository](https://github.com/malyalaspandhana-coder/NightWatch-AI)
+## Code Quality – SonarQube Cloud
+
+NightWatch AI uses SonarQube Cloud to analyze code quality and identify potential code issues.
+
+- Integrated with SonarQube Cloud.
+- Quality Gate: Passed.
+- Used for code quality analysis.
+- Helps maintain clean and reliable code.
