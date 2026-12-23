@@ -110,3 +110,8 @@ NightWatch AI uses SonarQube Cloud to analyze code quality and identify potentia
 - Quality Gate: Passed.
 - Used for code quality analysis.
 - Helps maintain clean and reliable code.
+## 🎥 Project Demo
+
+Watch the NightWatch AI demonstration:
+
+[▶ Watch Demo Video](https://1drv.ms/v/c/55ea5b4a7708ee70/IQBPG93uHNDMQa0p8dig0am2AQnl55ySzZ5ZI3bXOEzkF68?e=WliIwz)
