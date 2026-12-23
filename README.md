@@ -101,3 +101,12 @@ Sandbox: local, network none cannot be enforced on this host (no network confine
 - Operate: ready. Workflow/run trace receipt exists
 - Learn: ready. Learning signals remain supervised or explicitly disabled
 - Ship: needs_review. Development release record exists and production promotion remains gated
+
+## Code Quality – SonarQube Cloud
+
+NightWatch AI uses SonarQube Cloud to analyze code quality and identify potential code issues.
+
+- Integrated with SonarQube Cloud.
+- Quality Gate: Passed.
+- Used for code quality analysis.
+- Helps maintain clean and reliable code.
