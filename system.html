@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NightWatch AI | System Information</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-icon">◈</div><div><h2>NIGHTWATCH</h2><small>AI MONITORING SYSTEM</small></div></div>
+  <div class="nav-title">WORKSPACE</div>
+  <a class="nav-item " href="index.html"><span>▦</span>Overview</a>
+  <a class="nav-item " href="issues.html"><span>◉</span>GitHub Issues</a>
+  <a class="nav-item " href="priorities.html"><span>⚑</span>Priority Analysis</a>
+  <a class="nav-item " href="activity.html"><span>◷</span>Activity Logs</a>
+  <a class="nav-item " href="checkpoint.html"><span>⟳</span>Checkpoint Status</a>
+  <div class="nav-title">SYSTEM</div>
+  <a class="nav-item active" href="system.html"><span>⚙</span>System Information</a>
+  <div class="sidebar-footer">PROJECT STATUS<br><strong style="color:#68c6a1">● Dashboard available</strong><br>NightWatch AI</div>
+</aside>
+
+<main class="main"><header class="topbar"><div><h1>System Information</h1><p>NightWatch AI data sources and local runtime information</p></div><div class="top-status">● Dashboard Ready</div></header>
+
+<h3 class="section-heading">SYSTEM INFORMATION</h3>
+<section class="panel"><div class="panel-heading"><h3>NightWatch AI Runtime</h3></div>
+<div class="info-row"><span>Application</span><span>NightWatch AI</span></div>
+<div class="info-row"><span>Monitoring source</span><span>GitHub Issues API</span></div>
+<div class="info-row"><span>Dashboard data</span><span>Local JSONL and checkpoint files</span></div>
+<div class="info-row"><span>Issue log path</span><span>logs/nightwatch-log.jsonl</span></div>
+<div class="info-row"><span>Checkpoint path</span><span>logs/checkpoint.json</span></div>
+<p class="muted" style="margin-top:14px">This is a local monitoring dashboard. The status displayed depends on the project files served by the local HTTP server.</p></section>
+
+<p class="message" id="message">Connecting to NightWatch AI logs...</p>
+<footer class="footer">NIGHTWATCH AI · OVERNIGHT ISSUE TRIAGE</footer></main></div>
+<script src="app.js"></script></body></html>

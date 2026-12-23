@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NightWatch AI | Activity Logs</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-icon">◈</div><div><h2>NIGHTWATCH</h2><small>AI MONITORING SYSTEM</small></div></div>
+  <div class="nav-title">WORKSPACE</div>
+  <a class="nav-item " href="index.html"><span>▦</span>Overview</a>
+  <a class="nav-item " href="issues.html"><span>◉</span>GitHub Issues</a>
+  <a class="nav-item " href="priorities.html"><span>⚑</span>Priority Analysis</a>
+  <a class="nav-item active" href="activity.html"><span>◷</span>Activity Logs</a>
+  <a class="nav-item " href="checkpoint.html"><span>⟳</span>Checkpoint Status</a>
+  <div class="nav-title">SYSTEM</div>
+  <a class="nav-item " href="system.html"><span>⚙</span>System Information</a>
+  <div class="sidebar-footer">PROJECT STATUS<br><strong style="color:#68c6a1">● Dashboard available</strong><br>NightWatch AI</div>
+</aside>
+
+<main class="main"><header class="topbar"><div><h1>Activity Logs</h1><p>Collection history from the local JSONL log</p></div><div class="top-status">● Dashboard Ready</div></header>
+
+<h3 class="section-heading">COLLECTION ACTIVITY</h3>
+<section class="panel"><div class="panel-heading"><h3>Collection Log Summary</h3><small id="recordCount">Waiting for data</small></div>
+<div class="info-row"><span>Repository</span><span id="repository">--</span></div>
+<div class="info-row"><span>Latest collection timestamp</span><span id="lastRun">--</span></div>
+<div class="info-row"><span>Number of JSONL records</span><span id="logRecords">--</span></div>
+<div class="info-row"><span>Issues in latest collection</span><span id="total">--</span></div></section>
+<section class="panel"><div class="panel-heading"><h3>Recent collection records</h3></div>
+<div class="table-wrap"><table><thead><tr><th>RECORD</th><th>TIMESTAMP</th><th>REPOSITORY</th><th>ISSUES</th></tr></thead><tbody id="activityRows"><tr><td colspan="4">Waiting for data...</td></tr></tbody></table></div></section>
+
+<p class="message" id="message">Connecting to NightWatch AI logs...</p>
+<footer class="footer">NIGHTWATCH AI · OVERNIGHT ISSUE TRIAGE</footer></main></div>
+<script src="app.js"></script></body></html>

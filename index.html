@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NightWatch AI | Security Operations Overview</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-icon">◈</div><div><h2>NIGHTWATCH</h2><small>AI MONITORING SYSTEM</small></div></div>
+  <div class="nav-title">WORKSPACE</div>
+  <a class="nav-item active" href="index.html"><span>▦</span>Overview</a>
+  <a class="nav-item " href="issues.html"><span>◉</span>GitHub Issues</a>
+  <a class="nav-item " href="priorities.html"><span>⚑</span>Priority Analysis</a>
+  <a class="nav-item " href="activity.html"><span>◷</span>Activity Logs</a>
+  <a class="nav-item " href="checkpoint.html"><span>⟳</span>Checkpoint Status</a>
+  <div class="nav-title">SYSTEM</div>
+  <a class="nav-item " href="system.html"><span>⚙</span>System Information</a>
+  <div class="sidebar-footer">PROJECT STATUS<br><strong style="color:#68c6a1">● Dashboard available</strong><br>NightWatch AI</div>
+</aside>
+
+<main class="main"><header class="topbar"><div><h1>Security Operations Overview</h1><p>GitHub issue monitoring and overnight triage</p></div><div class="top-status">● Dashboard Ready</div></header>
+
+<h3 class="section-heading">ISSUE OVERVIEW</h3>
+<div class="stats">
+<div class="stat-card"><div class="stat-label">Total Issues</div><div class="stat-value blue" id="total">--</div></div>
+<div class="stat-card"><div class="stat-label">Critical Issues</div><div class="stat-value red" id="critical">--</div></div>
+<div class="stat-card"><div class="stat-label">High Priority</div><div class="stat-value yellow" id="high">--</div></div>
+<div class="stat-card"><div class="stat-label">Medium Priority</div><div class="stat-value green" id="medium">--</div></div></div>
+<section class="panel"><div class="panel-heading"><h3>Recent GitHub Issues</h3><small id="recordCount">Waiting for data</small></div>
+<div class="table-wrap"><table><thead><tr><th>ISSUE ID</th><th>TITLE</th><th>PRIORITY</th><th>STATUS</th><th>GITHUB</th></tr></thead><tbody id="issues"><tr><td colspan="5">Waiting for issue data...</td></tr></tbody></table></div></section>
+<div class="bottom-grid">
+<section class="panel"><div class="panel-heading"><h3>Monitoring Information</h3></div>
+<div class="info-row"><span>Repository</span><span id="repository">--</span></div><div class="info-row"><span>Last collection</span><span id="lastRun">--</span></div><div class="info-row"><span>Log records</span><span id="logRecords">--</span></div></section>
+<section class="panel"><div class="panel-heading"><h3>Checkpoint Information</h3></div>
+<div class="info-row"><span>Checkpoint file</span><span>checkpoint.json</span></div><div class="info-row"><span>Processed issues</span><span id="processed">--</span></div><div class="info-row"><span>Data source</span><span>Local project logs</span></div>
+<button class="refresh" onclick="loadDashboard()">↻ Refresh data</button></section></div>
+
+<p class="message" id="message">Connecting to NightWatch AI logs...</p>
+<footer class="footer">NIGHTWATCH AI · OVERNIGHT ISSUE TRIAGE</footer></main></div>
+<script src="app.js"></script></body></html>

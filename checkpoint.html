@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NightWatch AI | Checkpoint Status</title><link rel="stylesheet" href="style.css"></head>
+<body><div class="app">
+<aside class="sidebar">
+  <div class="brand"><div class="brand-icon">◈</div><div><h2>NIGHTWATCH</h2><small>AI MONITORING SYSTEM</small></div></div>
+  <div class="nav-title">WORKSPACE</div>
+  <a class="nav-item " href="index.html"><span>▦</span>Overview</a>
+  <a class="nav-item " href="issues.html"><span>◉</span>GitHub Issues</a>
+  <a class="nav-item " href="priorities.html"><span>⚑</span>Priority Analysis</a>
+  <a class="nav-item " href="activity.html"><span>◷</span>Activity Logs</a>
+  <a class="nav-item active" href="checkpoint.html"><span>⟳</span>Checkpoint Status</a>
+  <div class="nav-title">SYSTEM</div>
+  <a class="nav-item " href="system.html"><span>⚙</span>System Information</a>
+  <div class="sidebar-footer">PROJECT STATUS<br><strong style="color:#68c6a1">● Dashboard available</strong><br>NightWatch AI</div>
+</aside>
+
+<main class="main"><header class="topbar"><div><h1>Checkpoint Status</h1><p>Processed issue checkpoint information</p></div><div class="top-status">● Dashboard Ready</div></header>
+
+<h3 class="section-heading">CHECKPOINT STATE</h3>
+<section class="panel"><div class="panel-heading"><h3>Checkpoint Information</h3><button class="refresh" onclick="loadDashboard()">↻ Refresh data</button></div>
+<div class="info-row"><span>Checkpoint file</span><span>logs/checkpoint.json</span></div>
+<div class="info-row"><span>Processed issue IDs</span><span id="processed">--</span></div>
+<div class="info-row"><span>Unique processed IDs</span><span id="processedIds">--</span></div>
+<div class="info-row"><span>Data source</span><span>Local project logs</span></div>
+<p class="muted" style="margin-top:14px">The checkpoint indicates which issue IDs the collector has already processed, based on the local checkpoint file.</p></section>
+
+<p class="message" id="message">Connecting to NightWatch AI logs...</p>
+<footer class="footer">NIGHTWATCH AI · OVERNIGHT ISSUE TRIAGE</footer></main></div>
+<script src="app.js"></script></body></html>
