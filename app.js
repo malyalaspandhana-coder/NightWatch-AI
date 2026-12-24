@@ -2,7 +2,7 @@ async function loadDashboard() {
   const message = document.getElementById("message");
   if (message) message.textContent = "Loading latest project data...";
   try {
-    const response = await fetch("nightwatch-log.jsonl", { cache: "no-store" });
+    const response = await fetch("logs/nightwatch-log.jsonl", { cache: "no-store" });
     if (!response.ok) throw new Error("Could not load nightwatch-log.jsonl. Confirm the local server is running.");
     const raw = await response.text();
     const records = raw.split(/\r?\n/).filter(x => x.trim()).map(x => JSON.parse(x));
@@ -62,7 +62,7 @@ async function loadDashboard() {
       });
     }
 
-    const checkpointResponse = await fetch("checkpoint.json", {cache:"no-store"});
+    const checkpointResponse = await fetch("logs/checkpoint.json", { cache: "no-store" });
     if (checkpointResponse.ok) {
       const checkpoint = await checkpointResponse.json();
       if (Array.isArray(checkpoint)) {
