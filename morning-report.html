@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NightWatch AI - Morning Report</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 30px;
+  background: #0b1220;
+  color: #e5e7eb;
+  font-family: Arial, sans-serif;
+}
+.container { max-width: 950px; margin: auto; }
+h1 { color: #38bdf8; }
+.subtitle { color: #94a3b8; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin: 25px 0;
+}
+.card, .section {
+  background: #172033;
+  border: 1px solid #29364d;
+  border-radius: 12px;
+  padding: 20px;
+}
+.number { font-size: 30px; color: #38bdf8; font-weight: bold; }
+.label { color: #aab8cc; margin-top: 8px; }
+h2 { color: #7dd3fc; }
+li { margin: 12px 0; line-height: 1.5; }
+a { color: #38bdf8; }
+.notice { color: #fbbf24; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>NightWatch AI</h1>
+<p class="subtitle">Morning Security Operations Report</p>
+<p>Repository monitored: <strong>facebook/react</strong></p>
+
+<div class="cards">
+  <div class="card">
+    <div class="number">94</div>
+    <div class="label">Log records</div>
+  </div>
+  <div class="card">
+    <div class="number">4</div>
+    <div class="label">Processed issue IDs</div>
+  </div>
+  <div class="card">
+    <div class="number">1</div>
+    <div class="label">Latest total issues shown</div>
+  </div>
+</div>
+
+<div class="section">
+<h2>Monitoring Summary</h2>
+<ul>
+<li>GitHub issue information was collected repeatedly.</li>
+<li>Issue titles were classified using rule-based priority detection.</li>
+<li>Checkpoint data saved four processed issue IDs.</li>
+<li>Activity records were stored in a JSONL log file.</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Priority Monitoring</h2>
+<ul>
+<li>High-priority issues were identified by the classification rules.</li>
+<li>Previously processed issue IDs were tracked to help avoid duplicate processing.</li>
+</ul>
+</div>
+
+<div class="section">
+<h2>Monitoring Evidence</h2>
+<p>Latest visible log timestamp: <strong>23 December 2026, 09:14:29 UTC</strong></p>
+<p class="notice">The available log does not establish 12 uninterrupted hours of monitoring.</p>
+</div>
+
+<div class="section">
+<h2>Conclusion</h2>
+<p>NightWatch AI demonstrates GitHub issue collection, rule-based priority classification, activity logging, and checkpoint-based progress tracking through a dashboard.</p>
+</div>
+
+<p><a href="index.html">← Back to NightWatch AI Dashboard</a></p>
+
+</div>
+</body>
+</html>
