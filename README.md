@@ -115,3 +115,10 @@ NightWatch AI uses SonarQube Cloud to analyze code quality and identify potentia
 Watch the NightWatch AI demonstration:
 
 [▶ Watch Demo Video](https://1drv.ms/v/c/55ea5b4a7708ee70/IQBPG93uHNDMQa0p8dig0am2AQnl55ySzZ5ZI3bXOEzkF68?e=WliIwz)
+## 🌅 Morning Security Operations Report
+
+NightWatch AI generates a morning report summarising overnight GitHub issue monitoring, priority classification, activity logs, and checkpoint information.
+
+**View Morning Report:**
+
+https://malyalaspandhana-coder.github.io/NightWatch-AI/morning-report.html
